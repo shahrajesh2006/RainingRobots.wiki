@@ -1,0 +1,10 @@
+## # 4th April 2020
+
+How Alexa skill like weather work ?
+https://drive.google.com/file/d/11TNpqk2JP3C6rG5B6DGT3BU0i1ZcYTEm/view?usp=sharing
+
+who knew - 95% of world data travels using under sea cable ?
+https://www.submarinecablemap.com/#/
+
+AWS global infrastructure - 
+https://aws.amazon.com/about-aws/global-infrastructure/
