@@ -9,4 +9,5 @@ Welcome to the RainingRobots wiki!
 * Alexa family scheduling/reminders - stopwatch for counting time/day. 
 * Alexa send messages for upcoming
 * Alexa integration with spotify. 
+* Alexa security/authentication pattern like password. two factor authencation what to know and what you have.
 
