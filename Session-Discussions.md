@@ -6,5 +6,8 @@ https://drive.google.com/file/d/11TNpqk2JP3C6rG5B6DGT3BU0i1ZcYTEm/view?usp=shari
 who knew - 95% of world data travels using under sea cable ?
 https://www.submarinecablemap.com/#/
 
+Recently launched MAREA cable(speed of 160tbps) to  connect Virginia to Spain
+https://news.microsoft.com/marea/
+
 AWS global infrastructure - 
 https://aws.amazon.com/about-aws/global-infrastructure/
