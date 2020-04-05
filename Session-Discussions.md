@@ -13,3 +13,7 @@ AWS global infrastructure -
 https://aws.amazon.com/about-aws/global-infrastructure/
 
 ## # 5th April 2020
+
+API - Application Programming Interface.
+
+API is way for two software systems to talk to each other.  
