@@ -17,3 +17,11 @@ https://aws.amazon.com/about-aws/global-infrastructure/
 API - Application Programming Interface.
 
 API is way for two software systems to talk to each other.  
+
+JSON - Javascript Object Notation.
+
+JSON is way to specify data.  Example -
+{name: "John", age: 31, city: "New York"};
+{movie: "Star Wars Force Awakens", YearReleased: 2015, BoxOfficeCollection: "2 billion"};
+
+JSON is the way API tranfer data between two software systems.
