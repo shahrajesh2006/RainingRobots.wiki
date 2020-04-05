@@ -25,3 +25,5 @@ JSON is way to specify data.  Example -
 {movie: "Star Wars Force Awakens", YearReleased: 2015, BoxOfficeCollection: "2 billion"};
 
 JSON is the way API tranfer data between two software systems.
+
+What is Lambda function ? It is a type of AWS program which can be used to build Alexa skills. 
