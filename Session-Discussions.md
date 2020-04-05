@@ -11,3 +11,5 @@ https://news.microsoft.com/marea/
 
 AWS global infrastructure - 
 https://aws.amazon.com/about-aws/global-infrastructure/
+
+## # 5th April 2020
