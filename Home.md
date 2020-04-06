@@ -12,4 +12,5 @@ https://www.learnpython.org/en/Welcome (Please use this website)
 https://www.w3schools.com/python/default.asp
 
 Alexa Skill Developer Console -
+
 https://developer.amazon.com/alexa/console/ask
