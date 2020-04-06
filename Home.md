@@ -7,3 +7,6 @@ https://developer.amazon.com/en-US/alexa/alexa-skills-kit/get-deeper/tutorials-c
 
 Learn Python Programming
 https://www.w3schools.com/python/default.asp
+
+Alexa Skill Developer Console -
+https://developer.amazon.com/alexa/console/ask
