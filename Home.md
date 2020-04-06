@@ -14,3 +14,5 @@ https://www.w3schools.com/python/default.asp
 Alexa Skill Developer Console -
 
 https://developer.amazon.com/alexa/console/ask
+
+https://developer.amazon.com/en-US/docs/alexa/devconsole/test-your-skill.html
