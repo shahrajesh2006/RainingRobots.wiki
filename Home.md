@@ -15,4 +15,6 @@ Alexa Skill Developer Console -
 
 https://developer.amazon.com/alexa/console/ask
 
+https://www.youtube.com/watch?v=c8V781C7X1Q
+
 https://developer.amazon.com/en-US/docs/alexa/devconsole/test-your-skill.html
