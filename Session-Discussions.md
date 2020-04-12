@@ -32,3 +32,7 @@ What is Lambda function ? It is a type of AWS program which can be used to build
 
 Flow chart for High Low Number Guess Game:
 https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
+
+Basic Alexa Concepts
+
+Invocation - This means the words which will be used to invoke or open the skill.
