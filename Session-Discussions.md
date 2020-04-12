@@ -27,3 +27,8 @@ JSON is way to specify data.  Example -
 JSON is the way API tranfer data between two software systems.
 
 What is Lambda function ? It is a type of AWS program which can be used to build Alexa skills. 
+
+## 12th April 2020
+
+Flow chart for High Low Number Guess Game:
+https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
