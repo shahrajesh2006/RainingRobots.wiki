@@ -5,12 +5,6 @@ https://hangouts.google.com/group/umKRb68r9q5becx66
 
 https://developer.amazon.com/en-US/alexa/alexa-skills-kit/get-deeper/tutorials-code-samples/build-an-engaging-alexa-skill
 
-Learn Python Programming
-
-https://www.learnpython.org/en/Welcome (Please use this website)
-
-https://www.w3schools.com/python/default.asp
-
 Alexa Skill Developer Console -
 
 https://developer.amazon.com/alexa/console/ask
