@@ -15,6 +15,8 @@ Alexa Skill Developer Console -
 
 https://developer.amazon.com/alexa/console/ask
 
+https://developer.amazon.com/en-US/alexa/alexa-skills-kit/get-deeper/tutorials-code-samples/alexa-skill-python-tutorial
+
 https://www.youtube.com/watch?v=c8V781C7X1Q
 
 https://developer.amazon.com/en-US/docs/alexa/devconsole/test-your-skill.html
