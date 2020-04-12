@@ -36,3 +36,7 @@ https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 Basic Alexa Concepts
 
 Invocation - This means the words which will be used to invoke or open the skill.
+
+Intent- Something that skill can do ?
+
+Utterances- Is a way for a user to request for that intent.
