@@ -21,4 +21,6 @@ https://github.com/alexa
 
 https://www.youtube.com/watch?v=c8V781C7X1Q
 
+https://www.youtube.com/channel/UCbx0SPpWT6yB7_yY_ik7pmg
+
 https://developer.amazon.com/en-US/docs/alexa/devconsole/test-your-skill.html
