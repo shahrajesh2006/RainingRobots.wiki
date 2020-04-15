@@ -8,8 +8,15 @@ For number in numbers:
 
 Challenge #2 Answer
 
+Solution #1
 Cities = [“Richmond”, “New York”, “Chicago”, “Atlanta”, “Austin”, “Alexandria”]
-For I in cities
- X = I.startswith(“A”)
+For I in cites:
+ X = I.startwith(“A”)
  If x == True:
   Print (I)
+
+Solution #2
+Cities = [“Richmond”, “New York”, “Chicago”, “Atlanta”, “Austin”, “Alexandria”]
+ For i in cities
+ If i[0] == (“A”):
+  Print(I)
