@@ -7,3 +7,9 @@ For number in numbers:
 
 
 Challenge #2 Answer
+
+Cities = [“Richmond”, “New York”, “Chicago”, “Atlanta”, “Austin”, “Alexandria”]
+For I in cities
+ X = I.startswith(“A”)
+ If x == True:
+  Print (I)
