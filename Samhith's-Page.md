@@ -1,3 +1,4 @@
+The text won’t come out properly on github and won’t be broke up into rows
 Challenge #1 Answer
 
 Numbers = [1,7,3,6,9,20,5,6,8]
@@ -20,3 +21,4 @@ Cities = [“Richmond”, “New York”, “Chicago”, “Atlanta”, “Austi
  For i in cities
  If i[0] == (“A”):
   Print(I)
+
