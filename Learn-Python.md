@@ -25,3 +25,13 @@ mynum= input("Enter a number between 1 and 20: ")
 
 If user entered 10 then you will only print 20.
 
+# Programming Challenge 3:
+Guess a random number between 1-100
+Write a program to accept the input from user. - "Please enter a number between 1-100"
+If the user input is same as random number print "You Won!!"
+If the user input is lower than random mumber print "You guessed low"
+If the user input is higher than random number print "Youg guessed high"
+Allow user to continue : print "You want to guess again? y/n"
+if user enter "y" then continue program "Please enter a number between 1-100"
+if user enter "n" then exit the program.
+
