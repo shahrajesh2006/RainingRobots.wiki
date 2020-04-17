@@ -1,9 +1,8 @@
 ## # Aarav's Page
 
 Challenge 3
+
 import random 
-  
-print("Number guessing game") 
   
 number = random.randint(1, 101) 
   
