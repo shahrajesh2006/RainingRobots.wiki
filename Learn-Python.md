@@ -42,7 +42,7 @@ https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 
 # Programming Challenge 4:
 
-My Childish Game
+Can I Guess Your Favorite Animal? (Rajesh Uncles Childhood Game :)
 <pre>
 1. We will start with array of 10 Strings of animal names. 
 2. Please define array with following 10 animal names:
@@ -65,25 +65,19 @@ category 4: Lion, Tiger, Monkey, Snake, Giraffe, Elephant, Cheetah
 
 4. Print the original list to the user with all ten animals 
 5. Now ask the user to remember one of the 10 animals the list defined in step #2
-7. Ask the user if the animal is in category 1: (yes or no)
-8. Repeat step #5 for the rest of the categories (2,3,4)
-9. Add the numbers of the categories for which users answered "yes"
+7. First print each category for the user to see 
+8. Ask the user if the animal is in category 1: (yes or no)
+9. Repeat step #5 for the rest of the categories (2,3,4)
+10. Add the numbers of the categories for which users answered "yes"
    example: if the user remembers "monkey", then he should should say "yes" for categories 2 and 4. So the answer will be 
    2 + 4 = 6 ("Monkey", which corresponds to the sixth animal in the original array)
+11. Print "Your favorite animal is ___________" (based on the calculated value in #10)
 
+
+**HINTS**
+1. Define variables to capture the user inputs for each category
+2. Add all the "yes" answers from the user to find the your favorite animal
+3. For #11, you can reference and print the animal from the original list using LIST INDEX (ex. animals[1] = "Cat")
+  **REMEMBER WHILE CODING THAT A LIST STARTS WITH 0, NOT WITH 1**
 </pre>
 
-
-
-
-
-Write a program to accept the input from user. - "Please enter a number between 1-100"
-If the user input is same as random number print "You Won!!"
-If the user input is lower than random mumber print "You guessed low"
-If the user input is higher than random number print "Youg guessed high"
-Allow user to continue : print "You want to guess again? y/n"
-if user enter "y" then continue program "Please enter a number between 1-100"
-if user enter "n" then exit the program.
-https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
-
-</pre>
