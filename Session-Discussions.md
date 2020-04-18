@@ -42,3 +42,5 @@ Intent- Something that skill can do ?
 Utterances- Is a way for a user to request for that intent.
 
 ## 18th April 2020
+What is python "class" - Class is concept to combine functions under one umbrella.
+
