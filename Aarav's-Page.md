@@ -9,7 +9,7 @@ number = random.randint(1, 101)
 
 chances = 0
   
-print("Guess a number (between 1 and 101):")  
+print("Guess a number between 1 and 101:")  
   
 
 while chances < 5: 
