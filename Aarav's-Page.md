@@ -7,28 +7,20 @@ import random
 number = random.randint(1, 101) 
   
 
-chances = 0
   
 print("Guess a number between 1 and 101:")  
   
 
-while chances < 5: 
       
-    guess = int(input()) 
+guess = int(input()) 
       
-    if guess == number: 
+if guess == number: 
           
         print("You Won!!") 
-        break
+break
           
-    elif guess < number: 
+elif guess < number: 
         print("You guessed low.") 
   
-    else: 
-        print("You guessed high.") 
-          
-    chances += 1
-          
-          
-if not chances < 5: 
-    print("You Lose!!! The number is", number) 
+else: 
+        print("You guessed high.")
