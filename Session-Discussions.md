@@ -41,6 +41,87 @@ Intent- Something that skill can do ?
 
 Utterances- Is a way for a user to request for that intent.
 
-## 18th April 2020
+## 18th/19th April 2020
+<pre>
 What is python "class" - Class is concept to combine functions under one umbrella.
+Object Oriented Concept.
+There are two things we need to understand "Class" and "Object"
+Car is Class - Silver Corolla With License plate "123456" that is Object
+Boy is class - Vir, Neel, Aarav, Samhith,Vihaan are "Object" of that Class type.
+Laptop is class - Lenovo particular model x1234 is the Object of that Class
+Student is class - Neel,Vir,Aarav, Samhith,Vihaan are the Object of that class
+Player is class - Aarav is the Object of that Class type
+
+Student Class{
+# Attributes of Class 
+name,
+ age,
+ gender,
+ grade,
+ height,
+ weight
+
+# Behavior or functions of Class
+  sportskillstudentisgoodat
+  academicskillstuentisgoodat
+  canSolveRubicCube
+
+}
+
+Calculator{
+
+maxdigits
+
+#functions
+add
+subtract
+divide
+multiply
+}
+
+Car {
+
+ color
+ maxspeed
+ convertible #y/n
+
+#functions
+ drive
+ turnleft
+ park
+ reverse
+
+}
+
+GamingPlayer {
+  name
+  username
+  rank
+  achievements
+
+ #functions
+   play
+   pause
+   sweat
+   exit  
+}
+
+Laptop {
+  size
+  touchscreen
+  processor
+  memory
+  color
+
+# functions
+  playgames
+  goonline
+  learncoding
+  shop
+}
+</pre>
+  
+
+ 
+
 
