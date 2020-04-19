@@ -52,6 +52,10 @@ Laptop is class - Lenovo particular model x1234 is the Object of that Class
 Student is class - Neel,Vir,Aarav, Samhith,Vihaan are the Object of that class
 Player is class - Aarav is the Object of that Class type
 
+https://www.youtube.com/watch?v=wfcWRAxRVBA
+
+Robot class and objects
+
 Student Class{
 # Attributes of Class 
 name,
