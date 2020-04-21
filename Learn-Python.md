@@ -41,6 +41,7 @@ https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 </pre>
 
 # Programming Challenge 4:(Due By 4/25)
+INCLUDE HONOR CODE:  “I have neither given nor received unauthorized assistance on this assignment.” (initial)
 
 Can I Guess Your Favorite Animal? (Rajesh Uncles Childhood Game :)
 <pre>
