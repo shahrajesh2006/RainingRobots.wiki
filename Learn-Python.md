@@ -41,7 +41,7 @@ https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 </pre>
 
 # Programming Challenge 4:(Due By 4/25)
-INCLUDE HONOR CODE:  “I have neither given nor received unauthorized assistance on this assignment.” (initial)
+
 
 Can I Guess Your Favorite Animal? (Rajesh Uncles Childhood Game :)
 <pre>
@@ -80,6 +80,8 @@ category 4: Lion, Tiger, Monkey, Snake, Giraffe, Elephant, Cheetah
 2. Add all the "yes" answers from the user to find the your favorite animal
 3. For #11, you can reference and print the animal from the original list using LIST INDEX (ex. animals[1] = "Cat")
   **REMEMBER WHILE CODING THAT A LIST STARTS WITH 0, NOT WITH 1**
+
+INCLUDE HONOR CODE:  “I have neither given nor received unauthorized assistance on this assignment.” (initials)
 </pre>
 
 # Programming Challenge 5:(Due By 4/25)
