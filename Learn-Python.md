@@ -45,8 +45,8 @@ https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 
 Can I Guess Your Favorite Animal? (Rajesh Uncles Childhood Game :)
 <pre>
-1. We will start with array of 10 Strings of animal names. 
-2. Please define array with following 10 animal names:
+1. We will start with list of 10 Strings of animal names. 
+2. Please define list with following 10 animal names:
      1.Dog, 
      2.Cat, 
      3.Mouse, 
