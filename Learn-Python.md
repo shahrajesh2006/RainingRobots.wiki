@@ -58,7 +58,7 @@ Can I Guess Your Favorite Animal? (Rajesh Uncles Childhood Game :)
      9.Elephant, 
      10.Cheetah
 
-3. Then define four arrays with following categories
+3. Then define four list with following categories
 category 1: Dog, Tiger, Giraffe, Cheetah 
 category 2: Cat, Monkey, Elephant, Cheetah 
 category 3: Mouse, Snake, Giraffe, Elephant, Cheetah 
