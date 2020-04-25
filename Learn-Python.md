@@ -104,16 +104,18 @@ Guess a random number between 1-100
    c. "isGuessNumberValid(self, guessNumber)":Function which will compare the user's entered value and the random number 
        to return three values; high, low, and valid. 
 4. When the program is ran, ask for the following inputs from the user: "Enter player 1 name: "
-5. Create a new player object (for "player1"), with the three arguments which you defined in the constructor (ex. ("Rajesh", 4, 0)). (The player's name is captured from step 4) **Use the code Challenge 3 to generate a random number**
+5. Create a new player object (for "player1"), with the three arguments which you defined in the constructor (ex. ("Rajesh", 4, 0)). (The player's name is captured from step 4) 
+**Use the code Challenge 3 to generate a random number**
 6. Ask for the following inputs from the user: "Enter player 2 name: "
-7. Create a new player object (for "player2"), with the three arguments which you defined in the constructor (ex. ("Hansika", 8, 0)). (The player's name is captured from step 4) _**Use the code Challenge 3 to generate a random number**_
+7. Create a new player object (for "player2"), with the three arguments which you defined in the constructor (ex. ("Hansika", 8, 0)). (The player's name is captured from step 4) 
+**Use the code Challenge 3 to generate a random number**
 8. Print "player1.playerName" plays first.
 9. Take a user input for "Guess a number between 1-100"
 10. Call the function "isGuessNumberValid" on the "player1" object to find if the guess was high, low or valid. 
 11. If the player's was not high, print "You guessed high", 
     if low, print "You guessed low", 
     if valid, print "You guessed RIGHT!"
-    _**Repeat this in a loop till the user answer is valid**_
+    **Repeat this in a loop till the user answer is valid**
 12. Keep a counter of the number of attempts by calling the function "incrementNumberOfAttempts" on the "player1" object
 13. After player 1 successfully guesses right, print("Now" + player2.playerName + "plays!")
 14. Now repeat steps 9-13 for "player2"
