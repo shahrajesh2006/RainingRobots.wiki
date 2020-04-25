@@ -91,3 +91,27 @@ Create a constructor function
 Creatae two robot objects and call the function. 
 https://www.youtube.com/watch?v=wfcWRAxRVBA
 </pre>
+
+# Programming Challenge 6: (Due By 5/2)
+
+Guess a random number between 1-100
+<pre>
+1. Create a new challenge, in which you will modify the code from challenge 3.
+2. Now, we are creating a two player interactive game. 
+3. Create a class called "Player", which has the following constructors and functions:
+   a. Constructor with three arguments: "playerName", "randomNumber", and "numberOfAttempts"
+   b. "incrementNumberOfAttempts(self)": a function which will increment the number attempts by 1
+   c. "isGuessNumberValid(self, guessNumber)":Function which will compare the user's entered value and the random number 
+       to return three values; high, low, and valid. 
+4. When the program is ran, ask for the following inputs from the user: "Enter player 1 name: "
+5. Create a new player object (for "player1"), with the three arguments which you defined in the constructor (ex. ("Rajesh", 4, 0)). (The player's name is captured from step 4) **Use the code Challenge 3 to generate a random number**
+6. Ask for the following inputs from the user: "Enter player 2 name: "
+7. Create a new player object (for "player2"), with the three arguments which you defined in the constructor (ex. ("Hansika", 8, 0)). (The player's name is captured from step 4) **Use the code Challenge 3 to generate a random number**
+8. Print "player1.playerName" plays first.
+9. Print "Guess a number between 1-100"
+10. Call the function "isGuessNumberValid" on the "player1" object to find if the guess was high, low or valid. 
+11. If the player's was not high, print "You guessed high", 
+if low, print "You guessed low", 
+if valid, print "You guessed RIGHT!"
+
+</pre>
