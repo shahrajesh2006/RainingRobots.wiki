@@ -122,7 +122,7 @@ Guess a random number between 1-100 (Two Players)
 13. After player 1 successfully guesses right, print("Now" + player2.playerName + "plays!")
 14. Now repeat steps 9-13 for "player2"
 15. Compare the two player objects to see whose completed the game in the least amount of "numberOfAttempts"
-16. At the end print the name of the winner, along with the number of attempts. 
+16. At the end print the name of the winner, along with the number of attempts. Its possible to have a tie - in that case print "Its a tie"
 
 
 </pre>
