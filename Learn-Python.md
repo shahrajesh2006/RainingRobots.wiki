@@ -153,12 +153,12 @@ while count < 5:
   players.append(NewPlayer)
   count=count+1
 
-print("Following player are signed up...")
+print("Following player are signed up...Now lets play the Game")
 
 count=0
 while count < 5:
-  print(players[count].name)
-  count=count+1
+  players[count].playGame()
+  count=count+1 
 
 9. Write a loop to find who has the lowest attempt and print the Winner.
 </pre>
