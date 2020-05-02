@@ -126,3 +126,38 @@ Guess a random number between 1-100 (Two Players)
 
 
 </pre>
+
+# Programming Challenge 7: (Due By 5/9)
+
+<pre>
+1. Use the code you created for Challenge 6 in this challenge
+2. Move code for Player class to a new file "Player.py"
+3. import the Player class in the main.py and run the program to make sure it works
+4. Create a new function "playGame()" which will loop throug the player attempts - copy code from Challenge 6.
+5. Now this the program will start by asking how many players want to play(max 10)? If user enters 5. Then program will prompt for each players name for e.g. "Player 1 enter name: "Player 2 enter name: etc.
+6. There is limit of 10 players at a time.
+7. Think of using loop to take user input for names based on number of players entered
+8. Also you have to save the player objects in a list because you don't know how many players are going play.
+This can be done by defining a list variable as below
+
+print("Welcome to the random number game")
+
+players =[] #create empty list of players when the program starts
+
+# When you create player object you can add it to the list as shown below
+#Lest assume 5 players want to play the games
+count=0
+while count < 5:
+  playername= input("Player"+str(count+1)+ " what would you like your name to be:")
+  NewPlayer = Player(playername, random.randrange(1,101), 0)
+  players.append(NewPlayer)
+  count=count+1
+
+print("Following player are signed up...")
+
+count=0
+while count < 5:
+  print(players[count].name)
+  count=count+1
+
+</pre>
