@@ -16,6 +16,25 @@ https://aws.amazon.com/about-aws/global-infrastructure/
 
 API - Application Programming Interface.
 
+## # 5th May 2020
+
+Lets assume this scores in the order below
+Vir - 5 attempts
+Vihaan - 4 attempts
+Neel - 3 attempts
+Samhith - 4 attempts
+Aarav - 5 attempts
+
+So now to start lets assume Vir is winner.
+When loop throught all five. We wil replace the winner with better score
+So Vihaan will replace Vir
+Then in next loop Neel will replace Vihaan
+But for Samhith loop - Neel will still stay winner
+Also for Aarav's loop - Neel will still stay winner
+
+We will come out of the loop with Neel as winner!
+
+
 API is way for two software systems to talk to each other.  
 
 JSON - Javascript Object Notation.
