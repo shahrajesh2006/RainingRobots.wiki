@@ -161,4 +161,9 @@ while count < 5:
   count=count+1 
 
 9. Write a loop to find who has the lowest attempt and print the Winner.
+10. In case of tie the winner will be the first player to play the game.
 </pre>
+
+# Programming Challenge 7 Bonus: (Due By 5/12)
+If you find a tie in the Challenge 7. For example 5 players have following score : 2, 2, 3,3,5 or 2,4,5,2,3 
+Print all the Results for all the players and Print "Its a Tie - No clear winner!!"
