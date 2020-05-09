@@ -167,6 +167,7 @@ while count < 5:
 # Programming Challenge 7 Bonus: (Due By 5/12)
 User the python sort function to sort the players by the "attempts"
 attempts from low to high
+![](https://app.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G19CzoidIAVURYWBoAAgVRgfkd2dNzsrIT)
 To Do this python has built-in "sort" function
 players.sort(key=lambda x: x.attempts, reverse=False)
 
