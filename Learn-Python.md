@@ -167,10 +167,13 @@ while count < 5:
 # Programming Challenge 7 Bonus: (Due By 5/12)
 User the python sort function to sort the players by the "attempts"
 attempts from low to high
-![](https://drive.google.com/file/d/19CzoidIAVURYWBoAAgVRgfkd2dNzsrIT/view?usp=sharing)
+
 
 To Do this python has built-in "sort" function
 players.sort(key=lambda x: x.attempts, reverse=False)
+
+Click here to see the Sorting Diagram
+https://drive.google.com/file/d/19CzoidIAVURYWBoAAgVRgfkd2dNzsrIT/view?usp=sharing
 
 After the sort pick the first player as winner. If you have more players with same attempts(Which means its a Tie)
 print all the name from lowest to highest attempts.
