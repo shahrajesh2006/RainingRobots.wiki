@@ -167,10 +167,18 @@ while count < 5:
 # Programming Challenge 7 Bonus: (Due By 5/12)
 User the python sort function to sort the players by the "attempts"
 attempts from low to high
-# To Do this python has built-in "sort" function
+To Do this python has built-in "sort" function
 players.sort(key=lambda x: x.attempts, reverse=False)
 
 After the sort pick the first player as winner. If you have more players with same attempts(Which means its a Tie)
 print all the name from lowest to highest attempts.
 If you find a tie in the Challenge 7. For example 5 players have following score : 2, 2, 3,3,5 or 2,4,5,2,3 
 Print all the Results for all the players and Print "Its a Tie - No clear winner!!"
+
+# Programming Challenge 8 : (Due By 5/16)
+This challenge is using the program in Challenge 7.
+Save the winner score in a file name "bestscore.txt"
+When the program starts print again. Print the "Best Score is <number>"
+We will be using file operation for this challenge.
+https://www.geeksforgeeks.org/read-a-file-line-by-line-in-python/
+
