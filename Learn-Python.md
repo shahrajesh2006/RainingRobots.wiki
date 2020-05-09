@@ -176,9 +176,12 @@ If you find a tie in the Challenge 7. For example 5 players have following score
 Print all the Results for all the players and Print "Its a Tie - No clear winner!!"
 
 # Programming Challenge 8 : (Due By 5/16)
+<pre>
 This challenge is using the program in Challenge 7.
 Save the winner score in a file name "bestscore.txt"
-When the program starts print again. Print the "Best Score is <number>"
-We will be using file operation for this challenge.
-https://www.geeksforgeeks.org/read-a-file-line-by-line-in-python/
 
+When the program starts  Print the "Best Score is <number>"
+We will be using python file read/write operation for this challenge.
+
+https://www.geeksforgeeks.org/read-a-file-line-by-line-in-python/
+</pre>
