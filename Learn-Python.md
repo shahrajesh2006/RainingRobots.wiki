@@ -180,7 +180,7 @@ print all the name from lowest to highest attempts.
 If you find a tie in the Challenge 7. For example 5 players have following score : 2, 2, 3,3,5 or 2,4,5,2,3 
 Print all the Results for all the players and Print "Its a Tie - No clear winner!!"
 
-# Programming Challenge 8 : (Due By 5/16)
+# Programming Challenge 8 : (Due By 5/19)
 <pre>
 This challenge is using the program in Challenge 7.
 Save the winner score in a file name "bestscore.txt"
