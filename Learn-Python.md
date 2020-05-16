@@ -164,7 +164,7 @@ while count < 5:
 10. In case of tie the winner will be the first player to play the game.
 </pre>
 
-# Programming Challenge 7 Bonus: (Due By 5/16)
+# Programming Challenge 7 Bonus: (Due By 5/19)
 User the python sort function to sort the players by the "attempts"
 attempts from low to high
 
