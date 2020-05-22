@@ -198,18 +198,19 @@ https://www.geeksforgeeks.org/read-a-file-line-by-line-in-python/
 
 # Programming Challenge 8 (Bonus) : (Due By 5/28)
 <pre>
-In this challenge create new file "players.txt" which will store the player name and score at the end of the game as below:
+In this challenge create new file "players.txt" which will store the player name and 
+score at the end of the game as below:
 raj=5
 vir=2
 neel=4
 sam=1
 
-When the player enters his name to play the game, if the player has already played the game last time
-Welcome back <player name> your last score was:
+When the player enters his name to play the game, if the player has already played the game last time print
+Welcome back <playername> your last score was <score>
 or else print
 Welcome new player <player name>
 
-HINTS: you have to load all the player names and score in list in the starting of the program from "players.txt"
+HINTS: you have to load all the player names and score in a list in the starting of the program from "players.txt"
 When you player enters his name you have to loop through the list to find the player last score.  
 You will have to split the string "raj=5" as below
 playername_score="raj=5"
