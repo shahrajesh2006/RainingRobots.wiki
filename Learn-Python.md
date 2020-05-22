@@ -184,8 +184,8 @@ Print all the Results for all the players and Print "Its a Tie - No clear winner
 <pre>
 This challenge is using the program in Challenge 7.
 Save the winner score in a file name "bestscore.txt as two lines
-Winner of the the last game: <player name>
-Best score of the last game:<attempts>
+Winner of the the last game: "playername"
+Best score of the last game:"attempts"
 
 When the program starts  Print the following lines:
 Winner of the the last game: <player name>
@@ -210,9 +210,9 @@ vihaan=4
 hansika=2
 
 When the player enters his name to play the game, if the player has already played the game last time print
-Welcome back <playername> your last score was <score>
+Welcome back "playername" your last score was "score"
 or else print
-Welcome new player <player name>
+Welcome new player "playername"
 
 HINTS: you have to load all the player names and score in a list in the starting of the program from "players.txt"
 When you player enters his name you have to loop through the list to find the player last score.  
