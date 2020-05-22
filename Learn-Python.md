@@ -183,9 +183,14 @@ Print all the Results for all the players and Print "Its a Tie - No clear winner
 # Programming Challenge 8 : (Due By 5/19)
 <pre>
 This challenge is using the program in Challenge 7.
-Save the winner score in a file name "bestscore.txt"
+Save the winner score in a file name "bestscore.txt as two lines
+Winner of the the last game: <player name>
+Best score of the last game:<attempts>
 
-When the program starts  Print the "Best Score is <number>"
+When the program starts  Print the following lines:
+Winner of the the last game: <player name>
+Best score of the last game:<attempts>
+
 We will be using python file read/write operation for this challenge.
 
 https://www.geeksforgeeks.org/read-a-file-line-by-line-in-python/
