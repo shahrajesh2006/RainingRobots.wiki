@@ -198,6 +198,7 @@ https://www.geeksforgeeks.org/read-a-file-line-by-line-in-python/
 
 # Programming Challenge 8 (Bonus) : (Due By 5/28)
 <pre>
+Copy your code from Challenge 8 into new folder
 In this challenge create new file "players.txt" which will store the player name and 
 score at the end of the game as below:
 raj=5
