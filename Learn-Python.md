@@ -205,6 +205,8 @@ raj=5
 vir=2
 neel=4
 sam=1
+aarav=3
+vihaan=4
 
 When the player enters his name to play the game, if the player has already played the game last time print
 Welcome back <playername> your last score was <score>
