@@ -1,22 +1,49 @@
+[Learn Python Programming](#0A)
+
+[Online Editor](#0B)
+
+[Programming Challenge 1:](#C1)
+
+[Programming Challenge 2:](#C2)
+
+[Programming Challenge 3:](#C3)
+
+[Programming Challenge 4:](#C4)
+
+[Programming Challenge 5:](#C5)
+
+[Programming Challenge 6:](#C6)
+
+[Programming Challenge 7:](#C7)
+
+[Programming Challenge 8:](#C8)
+
+-------
+<a name="0A"/>
 # Learn Python Programming
 
 https://www.learnpython.org/en/Welcome (Please use this website)
 
 https://www.w3schools.com/python/default.asp
 
+<a name="0B"/>
 # Online Editor
 https://repl.it/languages/python3
 
+https://gitpod.io/#https://github.com/shahrajesh2006/RainingRobots
 
+<a name="C1"/>
 # Programming Challenge 1:
 In the below list var - write a program to find and print all the numbers greater than 5. Please use loop.
 
 numbers=[1,7,3,6,9,20,5,6,8]
 
+<a name="C2"/>
 # Programming Challenge 2:
 In the below list var - write a program to find and print all the cities which start with character "a". please use loop
 
 cities=["richmond","new york", "chicago", "altanta","san francisco","austin","alexandria"]
+
 
 # Bonus Challenge:
 For the challenge 1: accept the input from user as below and print all the number greater than that number.
@@ -25,6 +52,7 @@ mynum= input("Enter a number between 1 and 20: ")
 
 If user entered 10 then you will only print 20.
 
+<a name="C3"/>
 # Programming Challenge 3:
 
 Guess a random number between 1-100
@@ -40,6 +68,7 @@ https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 
 </pre>
 
+<a name="C4"/>
 # Programming Challenge 4:(Due By 4/25)
 
 
@@ -84,6 +113,7 @@ category 4: Lion, Tiger, Monkey, Snake, Giraffe, Elephant, Cheetah
 INCLUDE HONOR CODE:  “I have neither given nor received unauthorized assistance on this assignment.” (initials)
 </pre>
 
+<a name="C5"/>
 # Programming Challenge 5:(Due By 4/25)
 <pre>
 Create Robot Class with functions as described in the below video-
@@ -92,6 +122,7 @@ Creatae two robot objects and call the function.
 https://www.youtube.com/watch?v=wfcWRAxRVBA
 </pre>
 
+<a name="C6"/>
 # Programming Challenge 6: (Due By 5/2)
 
 Guess a random number between 1-100 (Two Players)
@@ -127,6 +158,7 @@ Guess a random number between 1-100 (Two Players)
 
 </pre>
 
+<a name="C7"/>
 # Programming Challenge 7: (Due By 5/9)
 
 <pre>
@@ -180,6 +212,7 @@ print all the name from lowest to highest attempts.
 If you find a tie in the Challenge 7. For example 5 players have following score : 2, 2, 3,3,5 or 2,4,5,2,3 
 Print all the Results for all the players and Print "Its a Tie - No clear winner!!"
 
+<a name="C8"/>
 # Programming Challenge 8 : (Due By 5/19)
 <pre>
 This challenge is using the program in Challenge 7.
