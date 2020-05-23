@@ -8,3 +8,6 @@ https://drive.google.com/file/d/13dEWqZsiCAMzNydjSE42TvddH2DfW1gW/view?usp=shari
 Memory-CPU-Hard Disk
 https://drive.google.com/file/d/109SCSO2L8kuQ4ZGtIJvvBbEQvtxcMASv/view?usp=sharing
 
+Player Sort Diagram
+https://drive.google.com/file/d/19CzoidIAVURYWBoAAgVRgfkd2dNzsrIT/view?usp=sharing
+
