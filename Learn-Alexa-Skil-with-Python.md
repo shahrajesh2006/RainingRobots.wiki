@@ -16,6 +16,8 @@
 
 -------
 <a name="C1"/>
+# Programming Challenge 1:
+
 <pre>
 Import the High Low Game from Alexa Skill Examples to get this working, make changes based on below steps.
 Write a program to accept the input from user. - "Please enter a number between 1-100"
@@ -28,7 +30,9 @@ if user enter "n" then exit the program.
 https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
 </pre>
 
-# Programming Challenge 1:
+
+
+--------
 In the below list var - write a program to find and print all the numbers greater than 5. Please use loop.
 
 numbers=[1,7,3,6,9,20,5,6,8]
