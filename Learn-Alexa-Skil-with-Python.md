@@ -20,14 +20,13 @@
 
 <pre>
 Import the High Low Game from Alexa Skill Examples to get this working, make changes based on below steps.
-Write a program to accept the input from user. - "Please enter a number between 1-100"
-If the user input is same as random number print "You Won!!"
-If the user input is lower than random mumber print "You guessed low"
-If the user input is higher than random number print "You guessed high"
-Allow user to continue : print "You want to guess again? y/n"
-if user enter "y" then continue program "Please enter a number between 1-100"
-if user enter "n" then exit the program.
-https://creately.com/diagram/example/hrwbhxhm2/Guess%20the%20Number%20Game
+Write a program to accept the input from user. - "Please say a number between 1-100"
+If the user input is same as random number say "You Won!!"
+If the user input is lower than random number say "You guessed low"
+If the user input is higher than random number say "You guessed high"
+Allow user to continue : Say "Do You want to guess again? say yes or no" (Create a new intent and slot to capture user input). 
+If user says yes - say ""Please say a number between 1-100"
+if user say no  - say bye bye
 </pre>
 
 
