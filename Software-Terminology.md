@@ -1,3 +1,3 @@
-SDK - Software Development Kit
-ASK - Alexa Skills Kit
-API - Application Programming Interface
+* SDK - Software Development Kit
+* ASK - Alexa Skills Kit
+* API - Application Programming Interface
