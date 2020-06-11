@@ -23,11 +23,11 @@ Import the High Low Game from Alexa Skill Examples to get this working, make cha
 When you launch the skill generate a random number and say "Welcome to RR Guess Number Game!Please say a number between 1-100"
 Create a intent "NumberIntent" (This is already existing) to capture the number.
 If the user input is same as random number say "You Won!!" Exit the game after this message. 
-If the user input is lower than random number say "You guessed low"
-If the user input is higher than random number say "You guessed high"
+If the user input is lower than random number say "You guessed low. Say ping to continue, and pong to stop."
+If the user input is higher than random number say "You guessed high Say ping to continue, and pong to stop."
 Create a new Intent "ContinueNumberGameIntent". (Create a new intent and slot to capture user input). 
-If user says yes - say ""Please say a number between 1-100"
-if user say no  - say "bye bye!"
+If user says ping - say ""Please say a number between 1-100"
+if user say pong  - say "bye bye!"
 </pre>
 
 
