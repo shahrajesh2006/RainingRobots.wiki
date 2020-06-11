@@ -20,7 +20,23 @@
 
 <pre>
 Import the High Low Game from Alexa Skill Examples to get this working, make changes based on below steps.
-When you launch the skill generate a random number and say "Welcome to RR Guess Number Game!Please say a number between 1-100"
+Change the invocation to "rr games" (Skill Invocation Name)
+
+In the "launch_request_handler" function make following change.
+change the speech_text to following "Welcome to RR Guess Number Game!Please say yes to continue and no to exit."
+If the user say "yes" following intent will be triggered
+
+AMAZON.YesIntent 
+Change the speech_text to "Great! Try saying a number between 1 and 100"
+Also make sure rand number is between 1 and 100
+
+NumberGuessIntent
+So when the user say a any number this intent is triggered
+Replace "Try saying a smaller number" with "Say ping to continue and pong to exit"
+Replace Try saying a larger number.with "Say ping to continue and pong to exit"
+
+-----
+
 Create a intent "NumberIntent" (This is already existing) to capture the number.
 If the user input is same as random number say "You Won!!" Exit the game after this message. 
 If the user input is lower than random number say "You guessed low. Say ping to continue, and pong to stop."
