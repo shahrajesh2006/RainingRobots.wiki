@@ -19,39 +19,31 @@
 
 # Programming Challenge 1:
 
-Import the High Low Game from Alexa Skill Examples to get this working
+Import the High Low Game from Alexa Skill Examples to get this working.
+Change the invocation to "rr games"
+
 Replace the the code lambda_function.py with code from here https://raw.githubusercontent.com/shahrajesh2006/RainingRobots/master/Rajesh/AlexaSkill/Challenge1/lambda_function.py
 
+This code has two main handlers:
+LaunchRequest
+NumberGuessIntent
+
 Run the game!
+Save "lambda_function.py" your code under your folder name in github "AlexaSkills/Challenge1"
+
 <a name="C2"/>
 # Programming Challenge 2:
 
 <pre>
-Import the High Low Game from Alexa Skill Examples to get this working, make changes based on below steps.
-Change the invocation to "rr games" (Skill Invocation Name)
-
-In the "launch_request_handler" function make following change.
-change the speech_text to following "Welcome to RR Guess Number Game!Please say yes to continue and no to exit."
-If the user say "yes" following intent will be triggered
-
+Use the code you created in Challenge 1.
+In this challenge we will introduce two new intents and write handler code for it.
 AMAZON.YesIntent 
-Change the speech_text to "Great! Try saying a number between 1 and 100"
-Also make sure rand number is between 1 and 100
+AMAZON.NoIntent 
 
-NumberGuessIntent
-So when the user say a any number this intent is triggered
-Replace "Try saying a smaller number" with "Say ping to continue and pong to exit"
-Replace Try saying a larger number.with "Say ping to continue and pong to exit"
+After every time user guesses a number, prompt "Do want to continue yes or no"
+If user says "yes" that will trigger AMAZON.YesIntent. This will prompt user -"Guess a number betwen 1 and 100"
+If user says "no" that will trigger AMAZON.NoIntent. This will prompt user "Thanks for playing, Bye Bye"
 
------
-
-Create a intent "NumberIntent" (This is already existing) to capture the number.
-If the user input is same as random number say "You Won!!" Exit the game after this message. 
-If the user input is lower than random number say "You guessed low. Say ping to continue, and pong to stop."
-If the user input is higher than random number say "You guessed high Say ping to continue, and pong to stop."
-Create a new Intent "ContinueNumberGameIntent". (Create a new intent and slot to capture user input). 
-If user says ping - say ""Please say a number between 1-100"
-if user say pong  - say "bye bye!"
 </pre>
 
 
