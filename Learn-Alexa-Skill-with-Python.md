@@ -18,7 +18,7 @@
 <a name="C1"/>
 
 # Programming Challenge 1:
-
+<pre>
 Import the High Low Game from Alexa Skill Examples to get this working.
 Change the invocation to "rr games"
 
@@ -30,7 +30,7 @@ NumberGuessIntent
 
 Run the game!
 Save "lambda_function.py" your code under your folder name in github "AlexaSkills/Challenge1"
-
+</pre>
 <a name="C2"/>
 
 # Programming Challenge 2:
