@@ -18,6 +18,13 @@
 <a name="C1"/>
 # Programming Challenge 1:
 
+Import the High Low Game from Alexa Skill Examples to get this working
+Replace the the code lambda_function.py with code from here https://raw.githubusercontent.com/shahrajesh2006/RainingRobots/master/Rajesh/AlexaSkill/Challenge1/lambda_function.py
+
+Run the game!
+<a name="C2"/>
+# Programming Challenge 2:
+
 <pre>
 Import the High Low Game from Alexa Skill Examples to get this working, make changes based on below steps.
 Change the invocation to "rr games" (Skill Invocation Name)
