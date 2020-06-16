@@ -17,7 +17,7 @@
 -------
 <a name="C1"/>
 
-# Programming Challenge 1:
+# Programming Challenge 1(due:06/18):
 <pre>
 Import the High Low Game from Alexa Skill Examples to get this working.
 Change the invocation to "rr games"
@@ -36,7 +36,7 @@ Save "lambda_function.py" your code under your folder name in github "AlexaSkill
 </pre>
 <a name="C2"/>
 
-# Programming Challenge 2:
+# Programming Challenge 2(due 06/23) :
 
 <pre>
 Use the code you created in Challenge 1.
