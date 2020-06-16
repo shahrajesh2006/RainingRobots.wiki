@@ -28,7 +28,10 @@ This code has two main handlers:
 LaunchRequest
 NumberGuessIntent
 
-Run the game!
+Play the game!
+
+Make sure you understand code in both handlers line by line.
+
 Save "lambda_function.py" your code under your folder name in github "AlexaSkills/Challenge1"
 </pre>
 <a name="C2"/>
