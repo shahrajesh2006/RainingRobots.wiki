@@ -32,6 +32,7 @@ Run the game!
 Save "lambda_function.py" your code under your folder name in github "AlexaSkills/Challenge1"
 
 <a name="C2"/>
+
 # Programming Challenge 2:
 
 <pre>
@@ -53,7 +54,7 @@ In the below list var - write a program to find and print all the numbers greate
 
 numbers=[1,7,3,6,9,20,5,6,8]
 
-<a name="C2"/>
+<a name="C2A"/>
 
 # Programming Challenge 2:
 In the below list var - write a program to find and print all the cities which start with character "a". please use loop
