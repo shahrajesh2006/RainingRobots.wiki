@@ -16,6 +16,7 @@
 
 -------
 <a name="C1"/>
+
 # Programming Challenge 1:
 
 Import the High Low Game from Alexa Skill Examples to get this working
