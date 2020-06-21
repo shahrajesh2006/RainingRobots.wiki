@@ -48,6 +48,8 @@ After every time user guesses a number, prompt "Do want to continue yes or no"
 If user says "yes" that will trigger AMAZON.YesIntent. This will prompt user -"Guess a number betwen 1 and 100"
 If user says "no" that will trigger AMAZON.NoIntent. This will prompt user "Thanks for playing, Bye Bye" and end the session.
 
+Bonus Challenge : Create a new variable "status" in the session, which will have two values "playing" and "waiting".
+In the launch request set the value to "playing".  When user is guessing number check the value is "playing" before proceeding further. Flip the value to "waiting" before checking the guess number.  In the YesIntent flip the value to "playing". 
 </pre>
 
 
