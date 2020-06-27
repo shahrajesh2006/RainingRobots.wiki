@@ -54,9 +54,19 @@ In the launch request set the value to "playing".  When user is guessing number 
 
 
 <a name="C3"/>
-# Programming Challenge 3(due 06/23) :
 
-Copy the code from Challenge 1 and Make it two player.
+# Programming Challenge 3(due 07/04) :
+
+Copy the code from Challenge 1 and Make it two player challenge. 
+User the Player class created earlier in the python challenge.
+Create the Player 1 and Player 2 object and save it in the session.
+Create a new intent to capture player names.
+Generate the Random number for each player.
+Save the Player names in the Session
+Start the game after both player have said the name.
+Save the score of each player in the session.
+
+
 
 
 
