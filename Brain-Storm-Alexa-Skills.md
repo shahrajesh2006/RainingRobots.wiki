@@ -10,6 +10,6 @@ Welcome to the RainingRobots wiki!
 * Alexa send messages for upcoming
 * Alexa integration with spotify. 
 * Alexa security/authentication pattern like password. two factor authencation what to know and what you have.
-* Alexa sill for lonely or senior folks 
+* Alexa skill for lonely or senior folks 
 * Alexa workout companion.
 
