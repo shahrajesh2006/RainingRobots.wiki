@@ -53,6 +53,11 @@ In the launch request set the value to "playing".  When user is guessing number 
 </pre>
 
 
+<a name="C3"/>
+# Programming Challenge 2(due 06/23) :
+
+Copy the code from Challenge 1 and Make it two player.
+
 
 --------
 In the below list var - write a program to find and print all the numbers greater than 5. Please use loop.
