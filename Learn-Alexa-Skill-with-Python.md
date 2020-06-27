@@ -54,9 +54,12 @@ In the launch request set the value to "playing".  When user is guessing number 
 
 
 <a name="C3"/>
-# Programming Challenge 2(due 06/23) :
+# Programming Challenge 3(due 06/23) :
 
 Copy the code from Challenge 1 and Make it two player.
+
+
+
 
 
 --------
