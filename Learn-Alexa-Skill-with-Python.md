@@ -62,7 +62,15 @@ User the Player class created earlier in the python challenge.
 Create the Player 1 and Player 2 object and save it in the session.
 Create a new intent to capture player names.
 Generate the Random number for each player.
-Save the Player names in the Session
+Save the Player names in the Session.
+Create a new variable "game_status" in the session, which will have values
+1. waiting_for_player_names
+2. player_one_playing
+3. player_two_playing
+4. results
+
+In the launch request set the value to "playing".  When user is guessing number check the value is "playing" before proceeding further. Flip the value to "waiting" before checking the guess number.  In the YesIntent flip the value to "playing". 
+
 Start the game after both player have said the name.
 Save the score of each player in the session.
 </pre>
