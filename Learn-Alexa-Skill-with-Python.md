@@ -64,7 +64,8 @@ Create a new intent to capture player names.
 Generate the Random number for each player.
 Save the Player names in the Session.
 Create a new variable "game_status" in the session, which will have values
-1. waiting_for_player_names
+1. waiting_for_player1_name
+3. waiting_for_player2_name
 2. player_one_playing
 3. player_two_playing
 4. results
